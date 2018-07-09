@@ -8,21 +8,17 @@ My friend and I have been developing a card game for a couple of years. Along wi
 &ast;Cough&ast; Sorry, I got carried away. Anyway, I hope to make something pretty cool here.
 
 ## Development Roadmap
-<ol>
-    <li>Card creator</li>
-        <ol>
-            <li>Upload images</li>
-            <li>logic to hide form elements depending on card type</li>
-            <li>Download png of card button</li>
-            <li>Improve styling</li>
-        </ol>
-    <li>Create landing page</li>
-    <li>Story pages, archive. Make tool to aid uploading new chapters.</li>
-    <li>Wiki/about/lore. Make a space for worldbuilding articles and community submissions.</li>
-    <li>Card Database. Let users browse all (approved) created cards</li>
-    <li>Play the card game. Make an online version of the card game (mvp)</li>
-    <li>User portal to save cards and decks, track games won, etc.</li>
-</ol>
+1. Card creator
+   1. ~~Upload images~~ *Done!*
+   2. logic to hide form elements depending on card type
+   3. Download png of card button
+   4. ~~Improve styling~~ *[Done!](https://github.com/OliviaMGiles/AMDA-Website/wiki/Style-0.2)*
+2. Create landing page
+3. Story pages, archive. Make tool to aid uploading new chapters
+4. Wiki/about/lore. Make a space for worldbuilding articles and community submissions
+5. Card Database. Let users browse all (approved) created cards
+6. Play the card game. Make an online version of the card game (mvp)
+7. User portal to save cards and decks, track games won, etc.
 
 
 
