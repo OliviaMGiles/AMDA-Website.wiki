@@ -1,3 +1,4 @@
+[[https://github.com/OliviaMGiles/AMDA-Website/blob/master/img/AMDA_captioned.png]]
 # Welcome to the AMDA-Website wiki!
 The wiki for the Website for Applied Multiverse Dynamics Associated, a fictional corporation/agency that explores the multiverse through means that suspiciusly resemble a trading card game.
 
