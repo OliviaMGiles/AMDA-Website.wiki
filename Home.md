@@ -10,7 +10,7 @@ My friend and I have been developing a card game for a couple of years. Along wi
 ## Development Roadmap
 1. Card creator
    1. ~~Upload images~~ *Done!*
-   2. logic to hide form elements depending on card type
+   2. ~~logic to hide form elements depending on card type~~ *Done!*
    3. Download png of card button
    4. ~~Improve styling~~ *[Done!](https://github.com/OliviaMGiles/AMDA-Website/wiki/Style-0.2)*
 2. Create landing page
